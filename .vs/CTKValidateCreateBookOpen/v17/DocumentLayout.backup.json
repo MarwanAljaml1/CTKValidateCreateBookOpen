@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKValidateCreateBookOpen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37E391A5-78B4-402E-9017-7C0E92DFA1F6}|CTKValidateCreateBookOpen\\CTKValidateCreateBookOpen.csproj|c:\\users\\omarehmaide\\source\\repos\\ctkvalidatecreatebookopen\\ctkvalidatecreatebookopen\\validateopenbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37E391A5-78B4-402E-9017-7C0E92DFA1F6}|CTKValidateCreateBookOpen\\CTKValidateCreateBookOpen.csproj|solutionrelative:ctkvalidatecreatebookopen\\validateopenbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValidateOpenBook.cs",
+              "DocumentMoniker": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKValidateCreateBookOpen\\CTKValidateCreateBookOpen\\ValidateOpenBook.cs",
+              "RelativeDocumentMoniker": "CTKValidateCreateBookOpen\\ValidateOpenBook.cs",
+              "ToolTip": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKValidateCreateBookOpen\\CTKValidateCreateBookOpen\\ValidateOpenBook.cs",
+              "RelativeToolTip": "CTKValidateCreateBookOpen\\ValidateOpenBook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T22:33:09.838Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
